@@ -1,0 +1,51 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background-color: #f9f9f9; /* Background color swalpa light aagi idkolona */
+  font-family: sans-serif;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-icon {
+  background-color: #2b3a67;
+  color: white;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-size: 15px;
+  color: #555;
+  transition: color 0.3s ease;
+}
+
+.nav-links li:hover {
+  color: #000;
+  font-weight: 600;
+}
+
+.menu-icon {
+  font-size: 24px;
+  cursor: pointer;
+}

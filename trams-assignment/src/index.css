@@ -1,0 +1,16 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #faf9f6; /* Design nalli iro thara light background */
+  font-family: sans-serif;
+  color: #333;
+}
+h1, h2, h3, .hero-title, .testimonials-title, .about-text-left h2, .about-text-right h2 {
+  font-family: 'Syne', sans-serif !important;
+  letter-spacing: -1px; /* Aksharagala madhya swalpa gap kadime madokke */
+}

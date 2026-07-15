@@ -1,0 +1,69 @@
+.offerings-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px 10%;
+  background-color: #faf9f6;
+  gap: 40px;
+}
+
+.offerings-left {
+  flex: 1;
+}
+
+.offerings-title {
+  font-size: 56px;
+  font-weight: 500;
+  line-height: 1.1;
+  color: #222;
+}
+
+.highlight-green {
+  background-color: #d1f2eb; /* Light green pill */
+  border-radius: 30px;
+  padding: 0 15px;
+  display: inline-block;
+}
+
+.offerings-right {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+}
+
+.offer-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0;
+  border-top: 1px solid #ddd; /* Kelagade ge design nalli iro thara lines */
+}
+
+/* Koneyalli iro item ge kelagade border beku */
+.offer-item:last-child {
+  border-bottom: 1px solid #ddd;
+}
+
+.offer-desc {
+  font-size: 14px;
+  color: #777;
+  flex: 1;
+}
+
+.offer-name {
+  font-size: 28px;
+  font-weight: 400;
+  color: #111;
+  flex: 2;
+}
+
+.arrow {
+  font-size: 24px;
+  color: #888;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.offer-item:hover .arrow {
+  transform: translateX(10px); /* Hover madidaga arrow munde hogutte */
+  color: #000;
+}

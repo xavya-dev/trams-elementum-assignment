@@ -1,0 +1,72 @@
+.hero-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 20px;
+  position: relative;
+  background-color: #faf9f6;
+  min-height: 80vh;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-size: 64px;
+  font-weight: 500;
+  color: #222;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  z-index: 10;
+  max-width: 800px;
+}
+
+/* Thin yellow underline */
+.highlight-yellow {
+  position: relative;
+  display: inline-block;
+  z-index: 1;
+}
+
+.highlight-yellow::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background-color: #fca311;
+  z-index: -1;
+  border-radius: 2px;
+}
+
+/* Pink pill background */
+.highlight-pink {
+  background-color: #ffc0cb;
+  border-radius: 40px;
+  padding: 0 20px;
+  display: inline-block;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  color: #555;
+  max-width: 600px;
+  line-height: 1.6;
+  z-index: 10;
+}
+
+/* Floating Avatars Styling (Moved exactly to the sides) */
+.avatar {
+  position: absolute;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  z-index: 1;
+}
+
+.a1 { top: 22%; left: 16%; width: 60px; height: 60px; }
+.a2 { top: 28%; right: 18%; width: 50px; height: 50px; }
+.a3 { bottom: 22%; left: 20%; width: 48px; height: 48px; }
+.a4 { bottom: 25%; right: 22%; width: 70px; height: 70px; }
+.a5 { top: 52%; right: 8%; width: 55px; height: 55px; }
